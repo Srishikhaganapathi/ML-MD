@@ -17,7 +17,6 @@ except FileNotFoundError:
 
 #Step 2:Display dataset Information
 print("\nOriginal Dataset:")
-print("-" * 50 )
 print(df.head())
 
 print("\nDataset Shape:",df.shape)
@@ -56,7 +55,8 @@ print("\nPCA applied successfully!")
 #Step 6:Display PCA results
 print("\nDIMENSIONALITY REDUCTION RESULTS")
 print("-" * 50)
-print("Original Number of Features:",reduced_data.shape[1])
+print("Original Number of Features:",df.shape[1])
+print("Reduced Number of Features:",reduced_data.shape[1])
 print("\nExplained Variance Ratio:")
 print(pca.explained_variance_ratio_)
 print("\nCumulative Explained Variance:")
