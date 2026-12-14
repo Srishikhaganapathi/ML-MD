@@ -37,7 +37,7 @@ if not all(pd.api.types.is_numeric_dtype(dtype) for dtype in df.dtypes):
     raise TypeError("All columns must contain numerical data!")
 
 #Check for missing values
-if df.null().values.any():
+if df.isnull().values.any():
     raise ValueError("Missing values detected in the dataset!")
 #Check for infinite values
 if not np.isfinite(df.to_numpy()).all():
