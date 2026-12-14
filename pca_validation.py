@@ -5,7 +5,7 @@ from sklearn.decomposition import PCA
 #Step 1:Load the dataset
 print("DATA VALIDATION AND DIMENSIONALITY REDUCTION")
 print("-" * 50)
-file_path="input_dataset.csv"
+file_path="input_data.csv"
 try:
   df=pd.read_csv(file_path)
   print("\nDataset loaded successfully!")
